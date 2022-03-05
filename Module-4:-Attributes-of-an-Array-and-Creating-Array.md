@@ -70,3 +70,38 @@ Consider the given array
 
 ![image 18](https://user-images.githubusercontent.com/65155038/156886402-3f0d8086-fd3a-4ed2-a269-df2b094d60a8.png)
 
+# Creating Basic NumPy Arrays
+## array( )
+- You can use array() function to create a numpy array.
+- You can see here the first row in arr is nothing but the first inner list [1, 2, 5, 7] and similarly the other rows are other inner lists index wise.
+​
+​![pasted image 0](https://user-images.githubusercontent.com/65155038/156887486-521e490c-fd00-4eb8-be8b-829c428caaf7.png)
+
+## arange( )
+- Use arange() function to create collection of continuous integers.
+​​
+![pasted image 0](https://user-images.githubusercontent.com/65155038/156887514-222004ab-a572-465f-a6cc-692231e51e56.png)
+
+Here 10 means - arange will generate first 10 integers starting from 0. Similarly if you pass 5 in bracket, it will generate numbers from 0 to 4 (i.e. first 5 integers) [ 0, 1, 2, 3, 4 ]
+
+## zeros( )
+
+- If you want to create a collection of zero values, you can use the zeros() function available in NumPy.
+- The zeros() function creates an n-dimensional array of zeros. If no shape is specified, then it will create a one-dimensional array:
+- For instance, 5 means - it will generate 5 zeros.
+
+![image21](https://user-images.githubusercontent.com/65155038/156887581-d5ee2588-4afd-411e-87c0-a6b3a7c4f007.png)
+
+## ones( )
+
+- In case you want collection of ones, NumPy has a function called ones().
+- Here 4 means - ones() will generate 4 ones.
+​​
+![pasted image 0](https://user-images.githubusercontent.com/65155038/156887667-eff13a3d-e558-44c8-aa97-6b5a47199657.png)
+
+## linspace( )
+- linspace() generates values which are equally spaced from each other.
+​
+![image 23](https://user-images.githubusercontent.com/65155038/156887713-89ed4744-b1ff-4d48-b04b-9bbd3f0fa55a.png)
+​
+- If you don’t pass ‘num’ argument, it will generate 50 equally spaced values.
