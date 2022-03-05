@@ -12,3 +12,13 @@
 
 - A vector is nothing but a single row or a single column in NumPy array.
 - Matrix refers to an array with more than one rows or columns.
+
+# Create NumPy Array from Python List
+1. Create a Python List
+
+![image](https://user-images.githubusercontent.com/65155038/156885098-73086d24-be2c-407a-b314-6cf82dfca046.png)
+
+2. Import NumPy
+3. Pass the Python list in np.array().
+
+![image 2](https://user-images.githubusercontent.com/65155038/156885206-76ead99b-18f1-4c08-98b5-6652affbdc96.png)
